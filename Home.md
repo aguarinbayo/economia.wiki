@@ -1,1 +1,1 @@
-Welcome to the economia wiki!
+## Cuadro de amortizacion 
